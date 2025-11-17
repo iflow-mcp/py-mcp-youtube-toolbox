@@ -1,0 +1,5 @@
+[2025-11-17 11:58:48] [START] 开始处理项目: py-mcp-youtube-toolbox
+[2025-11-17 11:58:48] [INFO] GitHub: https://github.com/jikime/py-mcp-youtube-toolbox
+[2025-11-17 11:59:29] [INFO] 修改pyproject.toml: name改为iflow-mcp_py-mcp-youtube-toolbox, 添加scripts配置
+[2025-11-17 12:00:14] [SUCCESS] 构建成功
+[2025-11-17 12:00:34] [SUCCESS] 本地测试成功,发现8个工具
